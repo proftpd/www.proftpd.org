@@ -8,19 +8,19 @@
 <h2>SHA256 Digest Hashes</h2>
 
 <pre>
-3b317c78af677d3678adb29c3a57590d3725c5446e1226d5080098f19871b9ef <a href="ftp://ftp.proftpd.org/distrib/source/proftpd-1.3.9f.tar.gz">proftpd-1.3.9f.tar.gz</a>
+4ffe82920d07cc5ab3ff06759c04471e48ff2d33927695ef29afb39094b91bf5 <a href="ftp://ftp.proftpd.org/distrib/source/proftpd-1.3.9g.tar.gz">proftpd-1.3.9g.tar.gz</a>
 f2315db3f05d0e822fb1063b38ba2670a91f0ea4b9018f7083c0b0ce6ee09ab0 <a href="ftp://ftp.proftpd.org/distrib/source/proftpd-1.3.10rc7.tar.gz">proftpd-1.3.10rc7.tar.gz</a>
 </pre>
 
 <h2>PGP Signatures</h2>
 
 <pre>
-<strong>proftpd-1.3.9f.tar.gz.asc</strong>
+<strong>proftpd-1.3.9g.tar.gz.asc</strong>
 -----BEGIN PGP SIGNATURE-----
 
-iF0EABECAB0WIQRpfmhNFmjWloQoQFy3jok/pRGXagUCav5PFwAKCRC3jok/pRGX
-avCaAJ4hF0OPnBVT0ttHjmcCNgk3WRH9BwCdE+PYL7fcfD6Ufw2VOhgOt2sUO7M=
-=oRJ9
+iF0EABECAB0WIQRpfmhNFmjWloQoQFy3jok/pRGXagUCayNJWwAKCRC3jok/pRGX
+amgkAKDsJeQTOI+TN5yYqlYU5IxGCYRaLgCfY91Z+7TnZWVzwLCt4SAUC4hA4OM=
+=ugOx
 -----END PGP SIGNATURE-----
 </pre>
 
