@@ -9,7 +9,7 @@
 
 <pre>
 3b317c78af677d3678adb29c3a57590d3725c5446e1226d5080098f19871b9ef <a href="ftp://ftp.proftpd.org/distrib/source/proftpd-1.3.9f.tar.gz">proftpd-1.3.9f.tar.gz</a>
-442da3417ff131309d21cf07965e3cbf6765ae0808a52e5998e2997893381c21 <a href="ftp://ftp.proftpd.org/distrib/source/proftpd-1.3.10rc6.tar.gz">proftpd-1.3.10rc6.tar.gz</a>
+f2315db3f05d0e822fb1063b38ba2670a91f0ea4b9018f7083c0b0ce6ee09ab0 <a href="ftp://ftp.proftpd.org/distrib/source/proftpd-1.3.10rc7.tar.gz">proftpd-1.3.10rc7.tar.gz</a>
 </pre>
 
 <h2>PGP Signatures</h2>
@@ -25,12 +25,12 @@ avCaAJ4hF0OPnBVT0ttHjmcCNgk3WRH9BwCdE+PYL7fcfD6Ufw2VOhgOt2sUO7M=
 </pre>
 
 <pre>
-<strong>proftpd-1.3.10rc6.tar.gz.asc</strong>
+<strong>proftpd-1.3.10rc7.tar.gz.asc</strong>
 -----BEGIN PGP SIGNATURE-----
 
-iF0EABECAB0WIQRpfmhNFmjWloQoQFy3jok/pRGXagUCav5JzQAKCRC3jok/pRGX
-ajQlAKCrOh8Ndd0SpgDveQ22lpxLR+ErjQCg5X3dG3kI9s8pBw+vc+y7qZzTmNA=
-=gvem
+iF0EABECAB0WIQRpfmhNFmjWloQoQFy3jok/pRGXagUCayNEnwAKCRC3jok/pRGX
+aspFAJ9k482ejdZti+3BOCF11y7y5b/pogCfadqXpj+TbvqtbsjZh9hfL2FYIN0=
+=otMJ
 -----END PGP SIGNATURE-----
 </pre>
 
